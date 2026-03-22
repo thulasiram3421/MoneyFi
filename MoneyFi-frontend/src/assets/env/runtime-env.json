@@ -1,0 +1,7 @@
+{
+    "GEMINI_API_KEY": "gemini-key",
+    "BASE_URL": "http://localhost:8765",
+    "USER_SERVICE_URL": "http://localhost:8500",
+    "GOOGLE_CLIENT_ID": "xxxxxxxxxxxxxxxxxxxxx",
+    "GITHUB_CLIENT_ID": "xxxxxxxxxxxxxx"
+  }
